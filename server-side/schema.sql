@@ -1,0 +1,11 @@
+-- CREATE TABLE IF NOT EXISTS books (
+--     id INTEGER PRIMARY KEY AUTOINCREMENT,
+--     title TEXT,
+--     author TEXT,
+--     rating REAL,
+--     price REAL,
+--     description TEXT,
+--     image TEXT
+-- );
+
+-- PRAGMA TABLE_INFO(books);

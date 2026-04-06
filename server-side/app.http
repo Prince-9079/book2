@@ -1,0 +1,39 @@
+GET http://localhost:3000/books/
+
+###
+
+GET http://localhost:3000/books/9
+
+###
+
+POST http://localhost:3000/books/
+Content-Type: application/json
+
+{
+  "title": "Marketing Stretegy",
+  "author": "Fredrik Miller",
+  "rating": 3.9,
+  "price": 366,
+  "description": "Related to Marketing Stretagies",
+  "image": "image10"
+}
+
+###
+PUT http://localhost:3000/books/9
+Content-Type: application/json
+
+  {
+    "id": 9,
+    "title": "Ek Khidki",
+    "author": "Dharmveer Bharti",
+    "rating": 4.6,
+    "price": 196,
+    "description": "Beautyfull Story",
+    "image": "image9"
+  }
+
+###
+
+DELETE http://localhost:3000/books/10
+
+  
